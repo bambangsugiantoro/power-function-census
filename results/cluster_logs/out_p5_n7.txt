@@ -1,0 +1,20 @@
+p=5 n=7 q=78125
+d=2 gcd=2 clen=7 Delta=1 spec: 1:78125
+d=3 gcd=1 clen=7 Delta=2 spec: 0:39062 1:1 2:39062
+d=4 gcd=4 clen=7 Delta=3 spec: 0:26042 1:39062 3:13021
+d=6 gcd=2 clen=7 Delta=1 spec: 1:78125
+d=26 gcd=2 clen=7 Delta=1 spec: 1:78125
+d=63 gcd=1 clen=7 Delta=2 spec: 0:39062 1:1 2:39062
+d=126 gcd=2 clen=7 Delta=1 spec: 1:78125
+d=624 gcd=4 clen=7 Delta=3 spec: 0:26042 1:39062 3:13021
+d=1563 gcd=1 clen=7 Delta=2 spec: 0:39062 1:1 2:39062
+d=19843 gcd=1 clen=7 Delta=2 spec: 0:39062 1:1 2:39062
+d=21043 gcd=1 clen=7 Delta=2 spec: 0:39062 1:1 2:39062
+d=26043 gcd=1 clen=7 Delta=2 spec: 0:39062 1:1 2:39062
+d=39064 gcd=4 clen=7 Delta=3 spec: 0:19546 1:43934 2:9744 3:4901
+d=39068 gcd=4 clen=7 Delta=3 spec: 0:22220 1:36136 2:17318 3:2451
+d=39088 gcd=4 clen=7 Delta=3 spec: 0:21562 1:37354 2:16856 3:2353
+d=39188 gcd=4 clen=7 Delta=3 spec: 0:21758 1:37018 2:16940 3:2409
+d=62499 gcd=1 clen=7 Delta=2 spec: 0:39062 1:1 2:39062
+classes=11163 Delta-distribution(small): 1:4 2:7 3:6 4:2 5:210 6:2628 7:1719 8:1277 9:32 10:3026 12:610 14:738 15:513 16:174 21:3 22:3 28:30 29:24 30:6
+DONE p=5 n=7

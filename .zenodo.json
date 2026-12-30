@@ -1,0 +1,12 @@
+{
+  "title": "Census of power functions over small finite fields of odd characteristic: differential spectra and c-differential uniformity",
+  "upload_type": "software",
+  "description": "Code, data tables and logs for an exhaustive census of power functions x^d over GF(p^n), p odd: differential spectra (24 fields up to 59049 elements plus cluster extension) and c-differential uniformity (20 fields).",
+  "creators": [
+    {"name": "Sugiantoro, Bambang", "affiliation": "Universitas Islam Negeri Sunan Kalijaga, Yogyakarta, Indonesia"},
+    {"name": "Hafizuddin, Faiz Akhmad", "affiliation": "Universitas Islam Negeri Sunan Kalijaga, Yogyakarta, Indonesia"}
+  ],
+  "license": "MIT",
+  "keywords": ["power function", "differential uniformity", "APN", "c-differential", "finite field"],
+  "access_right": "open"
+}

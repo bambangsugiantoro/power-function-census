@@ -1,0 +1,17 @@
+p=5 n=3 q=125
+d=2 gcd=2 clen=3 Delta=1 spec: 1:125
+d=3 gcd=1 clen=3 Delta=2 spec: 0:62 1:1 2:62
+d=4 gcd=4 clen=3 Delta=3 spec: 0:42 1:62 3:21
+d=6 gcd=2 clen=3 Delta=1 spec: 1:125
+d=8 gcd=4 clen=3 Delta=3 spec: 0:36 1:56 2:30 3:3
+d=12 gcd=4 clen=3 Delta=3 spec: 0:38 1:50 2:36 3:1
+d=14 gcd=2 clen=3 Delta=2 spec: 0:36 1:53 2:36
+d=16 gcd=4 clen=3 Delta=3 spec: 0:50 1:38 2:24 3:13
+d=18 gcd=2 clen=3 Delta=3 spec: 0:42 1:47 2:30 3:6
+d=24 gcd=4 clen=3 Delta=3 spec: 0:42 1:62 3:21
+d=43 gcd=1 clen=3 Delta=2 spec: 0:62 1:1 2:62
+d=64 gcd=4 clen=3 Delta=3 spec: 0:26 1:74 2:24 3:1
+d=68 gcd=4 clen=3 Delta=3 spec: 0:38 1:50 2:36 3:1
+d=99 gcd=1 clen=3 Delta=2 spec: 0:62 1:1 2:62
+classes=43 Delta-distribution(small): 1:2 2:4 3:8 4:3 5:5 6:8 7:2 8:2 9:1 10:1 11:2 30:2 32:1
+DONE p=5 n=3

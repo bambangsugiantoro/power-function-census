@@ -1,0 +1,8 @@
+p=7 n=8 q=5764801
+d=2 gcd=2 clen=8 Delta=1 spec: 1:5764801
+d=3 gcd=3 clen=8 Delta=2 spec: 0:2882400 1:1 2:2882400
+d=4 gcd=4 clen=8 Delta=3 spec: 0:1921600 1:2882400 2:2 3:960799
+d=172 gcd=4 clen=8 Delta=3 spec: 0:1921600 1:2882400 2:2 3:960799
+d=2403 gcd=3 clen=8 Delta=2 spec: 0:2882400 1:1 2:2882400
+d=8404 gcd=4 clen=8 Delta=3 spec: 0:1921600 1:2882400 2:2 3:960799
+d=411772 gcd=4 clen=8 Delta=3 spec: 0:1921600 1:2882400 2:2 3:960799

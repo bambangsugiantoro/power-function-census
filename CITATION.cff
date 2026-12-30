@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it using the metadata below."
+title: "Census of power functions over small finite fields of odd characteristic: differential spectra and c-differential uniformity"
+type: software
+authors:
+  - family-names: Sugiantoro
+    given-names: Bambang
+    affiliation: "Universitas Islam Negeri Sunan Kalijaga, Yogyakarta, Indonesia"
+  - family-names: Hafizuddin
+    given-names: Faiz Akhmad
+    affiliation: "Universitas Islam Negeri Sunan Kalijaga, Yogyakarta, Indonesia"
+license: MIT
+repository-code: "https://github.com/[OWNER]/[REPO]"
+version: "0.1.0"
+date-released: "2026-12-31"
+keywords: [power function, differential uniformity, APN, c-differential, finite field]

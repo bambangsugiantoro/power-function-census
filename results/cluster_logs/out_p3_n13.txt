@@ -1,0 +1,31 @@
+p=3 n=13 q=1594323
+d=2 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=4 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=10 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=14 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=28 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=82 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=122 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=244 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=730 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=1094 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=2186 gcd=2 clen=13 Delta=2 spec: 0:797160 1:3 2:797160
+d=9842 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=56942 gcd=2 clen=13 Delta=2 spec: 0:797160 1:3 2:797160
+d=88574 gcd=2 clen=13 Delta=1 spec: 1:1594323
+d=124154 gcd=2 clen=13 Delta=2 spec: 0:797160 1:3 2:797160
+d=132860 gcd=2 clen=13 Delta=3 spec: 0:449696 1:744903 2:349752 3:49972
+d=136154 gcd=2 clen=13 Delta=2 spec: 0:797160 1:3 2:797160
+d=159434 gcd=2 clen=13 Delta=2 spec: 0:797160 1:3 2:797160
+d=265720 gcd=2 clen=13 Delta=2 spec: 0:399828 1:794667 2:399828
+d=398582 gcd=2 clen=13 Delta=2 spec: 0:797160 1:3 2:797160
+d=531440 gcd=2 clen=13 Delta=2 spec: 0:797160 1:3 2:797160
+d=798254 gcd=2 clen=13 Delta=2 spec: 0:399828 1:794667 2:399828
+d=825632 gcd=2 clen=13 Delta=3 spec: 0:448604 1:746463 2:349908 3:49348
+d=859238 gcd=2 clen=13 Delta=3 spec: 0:450918 1:741237 2:353418 3:48750
+d=865238 gcd=2 clen=13 Delta=3 spec: 0:451464 1:742875 2:348504 3:51480
+d=876878 gcd=2 clen=13 Delta=3 spec: 0:446862 1:751221 2:345618 3:50622
+d=996452 gcd=2 clen=13 Delta=2 spec: 0:399828 1:794667 2:399828
+d=1062881 gcd=1 clen=13 Delta=3 spec: 0:797162 2:797160 3:1
+classes=122641 Delta-distribution(small): 1:12 2:10 3:6 4:30 5:3 6:397 7:30617 8:23909 9:3621 10:10595 11:44 12:41124 13:1 14:6422 15:7 16:379 17:3 18:37 19:1 20:7 21:3 26:2210 27:2243
+DONE p=3 n=13

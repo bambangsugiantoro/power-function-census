@@ -1,0 +1,13 @@
+p=7 n=5 q=16807
+d=2 gcd=2 clen=5 Delta=1 spec: 1:16807
+d=3 gcd=3 clen=5 Delta=2 spec: 0:8403 1:1 2:8403
+d=4 gcd=2 clen=5 Delta=3 spec: 0:5602 1:8403 2:2 3:2800
+d=8 gcd=2 clen=5 Delta=1 spec: 1:16807
+d=50 gcd=2 clen=5 Delta=1 spec: 1:16807
+d=172 gcd=2 clen=5 Delta=3 spec: 0:5602 1:8403 2:2 3:2800
+d=2858 gcd=2 clen=5 Delta=3 spec: 0:4480 1:8287 2:3600 3:440
+d=3152 gcd=2 clen=5 Delta=3 spec: 0:4440 1:8347 2:3600 3:420
+d=4202 gcd=2 clen=5 Delta=2 spec: 0:5280 1:6247 2:5280
+d=6002 gcd=2 clen=5 Delta=2 spec: 0:4200 1:8407 2:4200
+classes=3365 Delta-distribution(small): 1:3 2:3 3:4 4:9 5:447 6:732 7:190 8:567 9:6 10:824 11:241 12:205 14:11 15:1 16:3 20:20 21:3 22:6 32:25 34:24 37:18
+DONE p=7 n=5
