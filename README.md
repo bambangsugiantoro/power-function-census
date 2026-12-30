@@ -6,7 +6,7 @@ Code and data behind the manuscript on differential spectra of x^d over GF(p^n) 
 - `src/census_py.py` – vectorised Python census of differential spectra, up to Frobenius classes (`python census_py.py P N`, feasible for p^n up to ~60000).
 - `src/cdiff.c` – C census of c-differential uniformity (`gcc -O2 -o cdiff cdiff.c && ./cdiff P N`, q up to ~7000).
 - `results/cdiff_summary.csv`, `results/pcn_classes_nontrivial.csv` – c-differential results for 20 fields.
-- `data/` – put here: `census_all.csv.gz` (all classes, 24 fields), `apn_planar_family_map.csv`, `summary_apn_by_field.csv`.
+- `data/` – `census_all.csv.gz` (all classes, 24 fields), `apn_planar_family_map.csv`, `summary_apn_by_field.csv`.
 - `CITATION.cff`, `.zenodo.json` – metadata for citation and for the GitHub–Zenodo integration.
 
 ## Reproducing
@@ -19,8 +19,8 @@ Checks done: `cdiff 3 4`, `cdiff 5 3`, `cdiff 7 3` give the same numbers of clas
 ## Known corrections to the data tables
 `data/summary_apn_by_field.csv` and `data/apn_planar_family_map.csv` were produced before the family d(p^k+1) = 2 (mod p^n-1) was encoded for p = 3. With it, the classes d = 224 over GF(3^7) and d = 1970 over GF(3^9) are matched (they lie in the classes of 656 and 17714). Only d = 14 over GF(5^3) remains unmatched; it is a known unexplained entry of the Helleseth–Rong–Sandberg table.
 
-## Not included yet
-The cluster program `pwp.c` and the per-field logs of the extension runs (nine fields up to q = 7^7) are on the authors' HPC account and must be added before archiving.
+## Cluster program
+`src/cluster/pwp.c` is the C program used for the larger fields (see `src/cluster/README.md`); its raw logs are in `results/cluster_logs/`.
 
 ## Licence
 Code: MIT (see `LICENSE`). Data tables: CC BY 4.0 (set this on Zenodo).
